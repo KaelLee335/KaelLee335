@@ -16,9 +16,9 @@
 ```text
 🧭 Main quest         Enterprise AI Agents · Agent evaluation · RAG
 🗃️  Data layer         PostgreSQL · pgvector · SQLAlchemy · Alembic
-🔭 Observability      Langfuse · Structured logs · Replayable traces
+🔭 Observability      Langfuse · Replayable traces · Grounded metrics
 🛡️  Guard rails        Tenant isolation · Deterministic checks · Safe fallback
-🧪 Verification       pytest · Regression gates · Failure cases
+🧪 Verification       pytest · Counterfactual tests · Regression gates
 🏕️  Environment        Python · FastAPI · Vue · Docker Compose · WSL2
 📫 Camp mailbox       lzi835339@gmail.com
 ```
@@ -27,7 +27,7 @@
 
 - **[Enterprise Support Agent V2](https://github.com/KaelLee335/enterprise-support-agent-v2)** — 面向电商售后的全栈多租户 Agent 工程：FastAPI + LangGraph 编排订单、工单、物流、政策 RAG 与人工审批；PostgreSQL/pgvector 承载业务数据和向量检索实验，Vue 3 提供企业工作台，并以 Langfuse、结构化运行记录和自动化回归验证保障可观测、可评估与可追溯。
 - **[Enterprise Support Agent](https://github.com/KaelLee335/enterprise-support-agent)** — 基于 Dify Chatflow 的企业售后智能客服原型，覆盖政策知识库 RAG、只读订单查询和明确的安全边界；配套 Python 评估工具、45 类测试规格与 Streamlit 多轮演示界面。
-- **[Agent Evaluation Platform](https://github.com/KaelLee335/agent-evaluation-platform)** — 面向工具调用 Agent 的独立黑盒评估平台，以版本化用例分别检查工具选择、参数、状态、回答事实与安全边界；保存可重放 Trace，支持确定性评分、反事实验证、回归门禁、跨运行对比及不改写规则结论的可选 LLM Judge。
+- **[Agent Evaluation Platform](https://github.com/KaelLee335/agent-evaluation-platform)** — 面向工具调用 Agent 的独立黑盒评估平台，以版本化用例分别检查工具选择、参数、回答事实、最终状态与安全边界，并明确区分失败与不可测；保存可重放 Trace，支持确定性评分、反事实验证、数据集指纹、回归门禁、跨模型对比及不改写规则结论的可选 LLM Judge。
 - **[dsh-agent-eval](https://github.com/KaelLee335/dsh-agent-eval)** — DeepSeek Harness 评估桥接插件，可将当前会话捕获并导出为标准用例与 Trace JSONL，同时对本次运行进行确定性评分；通过跨项目契约测试确保插件与评估平台给出一致判定。
 
 ## 🎒 Inventory
@@ -45,16 +45,17 @@
   <img src="https://img.shields.io/badge/Chroma-Vector_Store-FCC624?style=flat-square" alt="Chroma vector store" />
   <img src="https://img.shields.io/badge/Langfuse-Observability-101010?style=flat-square" alt="Langfuse observability" />
   <img src="https://img.shields.io/badge/pytest-Regression_Tests-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest regression tests" />
+  <img src="https://img.shields.io/badge/Pydantic-Data_Contracts-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic data contracts" />
   <img src="https://img.shields.io/badge/Dify-Agent_Platform-f6c453?style=flat-square&logoColor=0d1f1a" alt="Dify agent platform" />
   <img src="https://img.shields.io/badge/Streamlit-Demo_UI-ff4b4b?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit demo UI" />
-  <img src="https://img.shields.io/badge/Evaluation-Regression_Gates-69b34c?style=flat-square" alt="Agent evaluation and regression gates" />
+  <img src="https://img.shields.io/badge/Evaluation-Replay_%26_Regression-69b34c?style=flat-square" alt="Agent evaluation replay and regression" />
 </p>
 
 ## 📜 Adventure Log
 
 <div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=KaelLee335&show_icons=true&hide_border=true&bg_color=0d1f1a&title_color=f6c453&text_color=d8e7cf&icon_color=69b34c&cache_seconds=21600&v=20261206" alt="KaelLee335 GitHub statistics" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=KaelLee335&layout=compact&hide_border=true&bg_color=0d1f1a&title_color=f6c453&text_color=d8e7cf&cache_seconds=21600&v=20261206" alt="KaelLee335 most used languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=KaelLee335&show_icons=true&hide_border=true&bg_color=0d1f1a&title_color=f6c453&text_color=d8e7cf&icon_color=69b34c&cache_seconds=21600&v=20261208" alt="KaelLee335 GitHub statistics" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=KaelLee335&layout=compact&hide_border=true&bg_color=0d1f1a&title_color=f6c453&text_color=d8e7cf&cache_seconds=21600&v=20261208" alt="KaelLee335 most used languages" />
 </div>
 
 <div align="center">
