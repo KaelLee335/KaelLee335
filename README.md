@@ -4,7 +4,7 @@
 
 # 🌲 KaelLee335's Forest Workshop
 
-### Building observable agents · Evaluating what they actually do · Shipping full-stack systems
+### Agent 评测 · 工具调用验证 · 回归测试
 
 <a href="mailto:lzi835339@gmail.com"><img src="https://img.shields.io/badge/Email-lzi835339%40gmail.com-f6c453?style=for-the-badge&logo=gmail&logoColor=0d1f1a" alt="Email" /></a>
 <a href="https://github.com/KaelLee335"><img src="https://img.shields.io/github/followers/KaelLee335?style=for-the-badge&logo=github&label=Adventurers&color=69b34c&labelColor=0d1f1a" alt="GitHub followers" /></a>
@@ -13,43 +13,19 @@
 
 ## 🪵 Base Camp
 
-```text
-🧭 Main quest         Enterprise AI Agents · Agent evaluation · RAG
-🗃️  Data layer         PostgreSQL · pgvector · SQLAlchemy · Alembic
-🔭 Observability      Langfuse · Replayable traces · Grounded metrics
-🛡️  Guard rails        Tenant isolation · Deterministic checks · Safe fallback
-🧪 Verification       pytest · Counterfactual tests · Regression gates
-🏕️  Environment        Python · FastAPI · Vue · Docker Compose · WSL2
-📫 Camp mailbox       lzi835339@gmail.com
-```
+我主要做工具调用型 Agent 的黑盒评测。用可复现的用例检查 Agent 调用了什么工具、执行后状态是否符合预期，以及回答是否与执行结果一致。评测结果附带可重放的执行记录，用于定位失败和检查版本回归。
 
 ### 🗺️ Active Quests
 
-- **[Enterprise Support Agent V2](https://github.com/KaelLee335/enterprise-support-agent-v2)** — 面向电商售后的全栈多租户 Agent 工程：FastAPI + LangGraph 编排订单、工单、物流、政策 RAG 与人工审批；PostgreSQL/pgvector 承载业务数据和向量检索实验，Vue 3 提供企业工作台，并以 Langfuse、结构化运行记录和自动化回归验证保障可观测、可评估与可追溯。
-- **[Enterprise Support Agent](https://github.com/KaelLee335/enterprise-support-agent)** — 基于 Dify Chatflow 的企业售后智能客服原型，覆盖政策知识库 RAG、只读订单查询和明确的安全边界；配套 Python 评估工具、45 类测试规格与 Streamlit 多轮演示界面。
-- **[Agent Evaluation Platform](https://github.com/KaelLee335/agent-evaluation-platform)** — 面向工具调用 Agent 的独立黑盒评估平台，以版本化用例分别检查工具选择、参数、回答事实、最终状态与安全边界，并明确区分失败与不可测；保存可重放 Trace，支持确定性评分、反事实验证、数据集指纹、回归门禁、跨模型对比及不改写规则结论的可选 LLM Judge。
-- **[dsh-agent-eval](https://github.com/KaelLee335/dsh-agent-eval)** — DeepSeek Harness 评估桥接插件，可将当前会话捕获并导出为标准用例与 Trace JSONL，同时对本次运行进行确定性评分；通过跨项目契约测试确保插件与评估平台给出一致判定。
+- **[Agent Evaluation Platform](https://github.com/KaelLee335/agent-evaluation-platform)** — 面向工具调用型 Agent 的独立评测平台。通过版本化用例和确定性评分，分别核验工具选择与参数、回答事实、最终状态和安全边界，并区分失败与不可测。支持执行轨迹重放、反事实测试、数据集指纹校验和 CI 回归门禁，LLM Judge 可提供独立的第二意见。
+- **[Enterprise Support Agent V2](https://github.com/KaelLee335/enterprise-support-agent-v2)** — 基于 FastAPI 与 LangGraph 的多租户电商售后 Agent，也是评测平台接入的业务样例。覆盖订单查询、政策 RAG、模拟物流和人工审批，可用来验证工具调用、权限边界和审批流程。
 
 ## 🎒 Inventory
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,nodejs,fastapi,postgres,vue,vite,sqlite,docker,git,github,githubactions,vscode,windows,linux&theme=dark&perline=8" alt="Python, JavaScript, Node.js, FastAPI, PostgreSQL, Vue, Vite, SQLite, Docker, Git, GitHub, GitHub Actions, VS Code, Windows and Linux" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-RAG-1c3c3c?style=flat-square&logo=langchain&logoColor=white" alt="LangChain RAG" />
-  <img src="https://img.shields.io/badge/LangGraph-Workflows-315c3b?style=flat-square" alt="LangGraph workflows" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-2.x-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy 2" />
-  <img src="https://img.shields.io/badge/Alembic-Migrations-6BA81E?style=flat-square" alt="Alembic migrations" />
-  <img src="https://img.shields.io/badge/pgvector-Vector_Search-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector vector search" />
-  <img src="https://img.shields.io/badge/Chroma-Vector_Store-FCC624?style=flat-square" alt="Chroma vector store" />
-  <img src="https://img.shields.io/badge/Langfuse-Observability-101010?style=flat-square" alt="Langfuse observability" />
-  <img src="https://img.shields.io/badge/pytest-Regression_Tests-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest regression tests" />
-  <img src="https://img.shields.io/badge/Pydantic-Data_Contracts-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic data contracts" />
-  <img src="https://img.shields.io/badge/Dify-Agent_Platform-f6c453?style=flat-square&logoColor=0d1f1a" alt="Dify agent platform" />
-  <img src="https://img.shields.io/badge/Streamlit-Demo_UI-ff4b4b?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit demo UI" />
-  <img src="https://img.shields.io/badge/Evaluation-Replay_%26_Regression-69b34c?style=flat-square" alt="Agent evaluation replay and regression" />
-</p>
+- **评测用例与接入** · Python、Pydantic、JSONL、HTTPX
+- **结果追踪与重放** · SQLite、结构化 Trace、离线 HTML 报告
+- **测试与回归** · pytest、反事实测试、GitHub Actions
+- **V2 业务样例** · FastAPI、LangGraph、PostgreSQL、pgvector、Vue 3
 
 ## 📜 Adventure Log
 
