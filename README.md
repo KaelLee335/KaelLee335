@@ -19,15 +19,15 @@ I’d like to explore automated algorithm discovery, agents that can modify thei
 
 ### 🗺️ Active Quests
 
-- **[Agent Evaluation Platform](https://github.com/KaelLee335/agent-evaluation-platform)** — 面向工具调用型 Agent 的独立评测平台。通过版本化用例和确定性评分，分别核验工具选择与参数、回答事实、最终状态和安全边界，并区分失败与不可测。支持执行轨迹重放、反事实测试、数据集指纹校验和 CI 回归门禁，LLM Judge 可提供独立的第二意见。
-- **[Enterprise Support Agent V2](https://github.com/KaelLee335/enterprise-support-agent-v2)** — 基于 FastAPI 与 LangGraph 的多租户电商售后 Agent，也是评测平台接入的业务样例。覆盖订单查询、政策 RAG、模拟物流和人工审批，可用来验证工具调用、权限边界和审批流程。
+- **[Agent Evaluation Platform](https://github.com/KaelLee335/agent-evaluation-platform)** — An independent platform for evaluating tool-using agents. It uses versioned test cases and rule-based scoring to check tool calls, answers, and outcomes. Replayable traces help diagnose failures and track regressions.
+- **[Enterprise Support Agent V2](https://github.com/KaelLee335/enterprise-support-agent-v2)** — An e-commerce support agent used to test how agents look up orders, answer policy questions, and handle permissions and human approvals.
 
 ## 🎒 Inventory
 
-- **评测用例与接入** · Python、Pydantic、JSONL、HTTPX
-- **结果追踪与重放** · SQLite、结构化 Trace、离线 HTML 报告
-- **测试与回归** · pytest、反事实测试、GitHub Actions
-- **V2 业务样例** · FastAPI、LangGraph、PostgreSQL、pgvector、Vue 3
+- **Evaluation and integration** · Python, Pydantic, JSONL, HTTPX
+- **Traces and reporting** · SQLite, trace replay, standalone HTML reports
+- **Testing and regression checks** · pytest, counterfactual tests, GitHub Actions
+- **V2 demo stack** · FastAPI, LangGraph, PostgreSQL, pgvector, Vue 3
 
 ## 📜 Adventure Log
 
