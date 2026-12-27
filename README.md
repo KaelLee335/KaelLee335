@@ -4,7 +4,7 @@
 
 # 🌲 KaelLee335's Forest Workshop
 
-### Agent 评测 · 工具调用验证 · 回归测试
+### Agent Evaluation · Workflow Automation · Open-Ended Self-Improvement
 
 <a href="mailto:lzi835339@gmail.com"><img src="https://img.shields.io/badge/Email-lzi835339%40gmail.com-f6c453?style=for-the-badge&logo=gmail&logoColor=0d1f1a" alt="Email" /></a>
 <a href="https://github.com/KaelLee335"><img src="https://img.shields.io/github/followers/KaelLee335?style=for-the-badge&logo=github&label=Adventurers&color=69b34c&labelColor=0d1f1a" alt="GitHub followers" /></a>
