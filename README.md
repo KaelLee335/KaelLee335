@@ -13,9 +13,9 @@
 
 ## 🪵 Base Camp
 
-最近在研究 Agent 评测和自动化。我最感兴趣的是，评测结果能不能反过来帮助 Agent 改进自己的做法。
+I’m exploring agent evaluation and automation. What interests me most is whether feedback from evaluations can help agents improve how they work.
 
-接下来想探索自动算法发现、Agent 自我修改和模型策略自进化。我也想把工作流自动优化用到企业场景里，看看业务流程能否随着反馈不断改进。更长远的兴趣是开放式自我改进，让系统能自己发现下一步值得尝试的方向。
+I’d like to explore automated algorithm discovery, agents that can modify their own behavior, and model strategies that evolve over time. I’m also curious about using automated workflow optimization to help businesses improve their processes through feedback. Longer term, I’m interested in open-ended self-improvement, where a system can identify what’s worth trying next.
 
 ### 🗺️ Active Quests
 
