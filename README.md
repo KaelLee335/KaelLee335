@@ -2,7 +2,7 @@
 
 <img src="./assets/pixel-forest-banner.png" width="100%" alt="Pixel-art fantasy forest at night" />
 
-# 🌲 KaelLee335's Forest Workshop
+# 🌲 KaelLee335's Workshop
 
 ### Agent Evaluation · Workflow Automation · Open-Ended Self-Improvement
 
